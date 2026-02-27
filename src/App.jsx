@@ -112,9 +112,7 @@ const RuleBookWebsite = () => {
     <section id="start" className="street-section hero-section">
       <div className="hero-bg" />
       <div className="hero-wrapper">
-        <div className="hero-image-container">
-          <img src="https://images.unsplash.com/photo-1486299267070-83823e5ca538?q=80&w=1200&auto=format&fit=crop" alt="Diamond Casino" className="hero-image gta-hero" />
-        </div>
+
         <div className="hero-content">
           <div className="hero-main-title">🎰 SPIEL DES LEBENS</div>
           <div className="hero-sub-title">GTA V EDITION</div>
@@ -149,9 +147,6 @@ const RuleBookWebsite = () => {
     <section id="material" className="street-section material-section">
       <div className="material-container">
         <div className="story-with-image">
-          <div className="story-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=800&auto=format&fit=crop" alt="Luxury Supercar" className="story-image gta-img" />
-          </div>
           <div className="story-content">
             <p className="story-narrative">
               Lamar sitzt auf der Haube eines verschlissenen Lowriders vor seinem Compound in South Los Santos. Die Sonne knallt herunter und überall liegen Kartenkarten, Würfel und Geldscheine verstreut. "Yo, check das aus, Homie," grinst er dich an. "Alles was du brauchst, um in diesem Spiel nicht auf die Schnauze zu fallen, ist direkt hier. Ein ordentliches Spielfeld, damit du nicht im Kreis rumfährst, nen Drehrad weil Würfel sind für Casual Gamers, deine Auto, damit die Gangster reißen nicht deine Pfefferkuchen aus, und vor allem: KOHLE! Ohne Geld bist du in Los Santos ein verdammter Penner." Er deutet auf alle Item. "Das ist alles was 'n Mann braucht um groß zu machen in dieser Stadt."
@@ -208,9 +203,6 @@ const RuleBookWebsite = () => {
     <section id="regeln" className="street-section regeln-section">
       <div className="regeln-container">
         <div className="story-with-image">
-          <div className="story-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1551632786-de41ec16a83a?q=80&w=800&auto=format&fit=crop" alt="Casino Gaming Table" className="story-image gta-img" />
-          </div>
           <div className="story-content">
             <p className="story-narrative">
               Trevor liegt in seinem Wohnwagen, umgeben von Bierflaschen und dem Gestank nach Benzin und Schweißperlen. Er reckt sich und schaut dich mit wildem Blick an: "Weißt du, der Tag fängt immer gleich an – aufstehen, Saufen, Leute ärgern, wieder saufen. Aber im Leben, Kumpel, braucht man STRUKTUR! Jeden verdammten Tag das gleiche Schema. Zug um Zug, Regel für Regel. Das ist die Basis für Erfolg. Der erste der nicht nach Plan spielt, wird Abschaum. Denk dran: Gehalt kassieren, drehen, ziehen, fertig. Wer das nicht kapiert, ist ein Versager."
@@ -290,9 +282,6 @@ const RuleBookWebsite = () => {
     <section id="felder" className="street-section felder-section">
       <div className="felder-container">
         <div className="story-with-image">
-          <div className="story-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=800&auto=format&fit=crop" alt="Neon City Night" className="story-image gta-img" />
-          </div>
           <div className="story-content">
             <p className="story-narrative">
               Franklin lehnt gegen seinen Banshee und beobachtet die Stadt unter sich. "Los Santos ist wie 'n Schachbrett, Homie. Jedes Viertel hat seine Farbe, seine Stimmung, seine Regeln. In Strawberry wirst du innerhalb von fünf Minuten abgemurkst, wenn du false steppin'. Rockford Hills ignoriert dich, weil du zu arm bist. Und Vinewood? Da denken die, sie sind wer, bis sie merken dass sie nur Puppen für die wirklich Reichen sind." Er deutet auf die Spielfelder. "Diese Farben hier? Das ist deine Überlebenschance. Gelb bedeutet: pass auf. Grün bedeutet: Zahltag oder Kündigung. Orange = STOP, denk nach. Rot = Familie, Heirat, Babys, Chaos. Blau = jemand verklagt dich und du bist verdammt wenn du nicht aufpasst."
@@ -338,9 +327,6 @@ const RuleBookWebsite = () => {
     <section className="street-section immobilien-section">
       <div className="immobilien-container">
         <div className="story-with-image">
-          <div className="story-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=800&auto=format&fit=crop" alt="Luxury Penthouse" className="story-image gta-img" />
-          </div>
           <div className="story-content">
             <p className="story-narrative">
               Tony Prince steht auf der Terrasse des Diamond Casino Resort, die Hand am Cocktail, und schaut auf die Stadt herab. "Von hier oben sieht man alles, Liebling. Die Villen, die Penthouse-Apartments, die Bruchbuden in South Los. Und jedes dieser Häuser, jede verdammte Immobilie, könnte dir gehören." Er nimmt einen Schluck. "Aber pass auf: Immobilien sind wie Frauen. Sie sind teuer, unberechenbar, und manchmal kriegst du 'ne Bruchbude die nur Ärger macht und dich bankrott macht. ABER!" Seine Augen leuchten auf. "Wenn du den richtigen Riecher hast, wenn du ein echtes Geschäftsgefühl hast, machst du dicke Gewinne. Kaufen, halten, verkaufen. Das ist der Code."
@@ -369,9 +355,6 @@ const RuleBookWebsite = () => {
     <section id="ende" className="street-section spielende-section">
       <div className="spielende-container">
         <div className="story-with-image">
-          <div className="story-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop" alt="Luxury Yacht" className="story-image gta-img" />
-          </div>
           <div className="story-content">
             <p className="story-narrative">
               Ein alter Mann sitzt auf einer Bank vor dem Altersheim in Paleto Bay. Das Meer rauscht, die Sonne geht unter, und der Wind pustet Salz in sein Gesicht. Er zündet sich eine Zigarette an, kratzt sich am Kinn und schaut dich an. "Weißt du, Junge, ich hab' mein ganzes Leben gekämpft. Gedealt, geraubt, gezockt, geliebt, gehasst. Und jetzt... sitz ich hier und guck aufs Meer." Er deutet auf zwei Pfade in der Ferne. "Es gibt zwei Endziele im Leben: Die Millionsvilla mit Champagner und die dicke Kohle, oder das Altersheim mit Frieden und 'nem Dach über dem Kopf. Egal wo du landest – Am Ende zählt nur, wie viel du übrig hast. Ob du es mit einem Lächeln ausgeben kannst, oder ob du es voller Bedauern siehst."

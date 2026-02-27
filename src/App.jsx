@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
+import logoImg from './assets/1.png';
 import { ChevronDown, Briefcase, Dices, DollarSign, MapPin, AlertCircle, Building2, Trophy } from 'lucide-react';
 
 const RuleBookWebsite = () => {
@@ -8,8 +9,16 @@ const RuleBookWebsite = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [wantedLevel, setWantedLevel] = useState(0);
   const [loading, setLoading] = useState(true);
+  // separate state to control whether the loader is mounted at all
+  const [showLoader, setShowLoader] = useState(true);
 
   useEffect(() => {
+    // always reset scroll position when the component mounts (fix first-load jump)
+    window.scrollTo(0, 0);
+
+    // when loader is showing, prevent background scroll
+    document.body.style.overflow = 'hidden';
+
     // Simuliere Loading Screen
     const loadTimer = setTimeout(() => setLoading(false), 3500);
     
@@ -30,6 +39,7 @@ const RuleBookWebsite = () => {
     return () => {
       clearTimeout(loadTimer);
       window.removeEventListener('scroll', handleScroll);
+      document.body.style.overflow = ''; // restore
     };
   }, []);
 
@@ -45,12 +55,18 @@ const RuleBookWebsite = () => {
   const LoadingScreen = () => (
     <div className={`gta-loading-screen ${!loading ? 'fade-out' : ''}`}>
       <div className="loading-content">
-        <div className="loading-logo">GTA V ONLINE</div>
+        {/* show app logo image above text */}
+        <img src={logoImg} alt="Logo" className="loading-img" />
+        <div className="loading-logo">
+          <span className="logo-main">GTA V</span>
+          <span className="logo-sub">ONLINE</span>
+        </div>
         <div className="loading-title">SPIEL DES LEBENS</div>
         <div className="loading-subtitle">Los Santos Board Game Rules</div>
         
         <div className="loading-bar-container">
-          <div className="loading-bar-fill" style={{ width: '100%', animation: 'loading 3s ease-in-out forwards' }}></div>
+          {/* bar fill starts at zero via CSS animation */}
+          <div className="loading-bar-fill"></div>
         </div>
         
         <div className="loading-text">LOADING...</div>
@@ -85,7 +101,9 @@ const RuleBookWebsite = () => {
   const Navigation = () => (
     <nav className={`sticky-nav${scrolled ? ' scrolled' : ''}`}>
       <div className="nav-container">
-        <div className="hero-title neon-text nav-title">🎰 SPIEL DES LEBENS</div>
+        <div className="hero-title neon-text nav-title">
+          <img src={logoImg} alt="Logo" className="app-logo" /> 🎰 SPIEL DES LEBENS
+        </div>
         <div className="nav-links">
           {[
             { id: 'start', label: 'START' },
@@ -411,9 +429,23 @@ const RuleBookWebsite = () => {
     </footer>
   );
 
+  // when loading state becomes false we keep the loader around for a short
+  // time so the fade‑out animation can play before unmounting
+  useEffect(() => {
+    if (!loading) {
+      // restore scrollability right away once we're fading out
+      document.body.style.overflow = '';
+
+      const tidy = setTimeout(() => setShowLoader(false), 500);
+      // also ensure we end up at top once loader is gone
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      return () => clearTimeout(tidy);
+    }
+  }, [loading]);
+
   return (
     <div className="main-bg">
-      {loading && <LoadingScreen />}
+      {showLoader && <LoadingScreen />}
       <div className="grain" />
       <div className="scan-line" />
       <ProgressBar />

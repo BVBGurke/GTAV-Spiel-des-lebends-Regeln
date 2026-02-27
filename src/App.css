@@ -5,6 +5,7 @@
     --gta-accent-dark: #008f4c;
     --gta-danger: #ff1744;
     --gta-blue: #00a2ff;
+    --gta-gold: #ffd700;
     --gta-text: #ffffff;
     --gta-text-dim: #b0b0b0;
     --gta-border: #333333;
@@ -32,12 +33,27 @@ body {
 .gta-loading-screen {
     position: fixed;
     inset: 0;
-    background: #000;
+    /* darker gradient to mimic GTA loading background */
+    background: linear-gradient(135deg, #000 0%, #111 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     z-index: 9999;
+    /* prevent the page from scrolling while loader is active */
+    overflow: hidden;
+}
+
+/* fade out class applied when loading completes */
+.gta-loading-screen.fade-out {
+    animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
 }
 
 .loading-logo {
@@ -51,17 +67,82 @@ body {
     height: 6px;
     background: #222;
     margin-top: 20px;
+    border: 1px solid var(--gta-border);
+    overflow: hidden;
 }
 
 .loading-bar-fill {
     width: 0%;
     height: 100%;
-    background: #fff;
+    background: var(--gta-gold);
     animation: loading 3s forwards;
 }
 
 @keyframes loading {
+    from { width: 0%; }
     to { width: 100%; }
+}
+
+/* ================= LOADING CONTENT ================= */
+
+.app-logo {
+    width: 48px;
+    height: auto;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.loading-img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.loading-content {
+    text-align: center;
+    color: var(--gta-text);
+}
+
+.loading-logo {
+    font-family: var(--font-display);
+    font-weight: 900;
+    color: var(--gta-text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1;
+}
+
+.loading-logo .logo-main {
+    font-size: 90px;
+}
+
+.loading-logo .logo-sub {
+    font-size: 40px;
+    margin-top: -10px;
+}
+
+.loading-title {
+    margin-top: 10px;
+    font-size: 32px;
+    color: var(--gta-accent);
+}
+
+.loading-subtitle {
+    font-size: 18px;
+    color: var(--gta-text-dim);
+}
+
+.loading-text {
+    margin-top: 15px;
+    font-family: var(--font-display);
+    font-size: 20px;
+}
+
+.loading-tip {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--gta-text-dim);
 }
 
 /* ================= NAV ================= */

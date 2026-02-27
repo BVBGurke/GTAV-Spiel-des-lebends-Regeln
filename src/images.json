@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "id": "hero",
+      "section": "Hero Section",
+      "context": "Diamond Casino - Startseite Header",
+      "description": "Großes Hintergrund-Bild am Anfang der Seite",
+      "usage": "Hero Image in HeroSection Component",
+      "url": "https://images.unsplash.com/photo-1486299267070-83823e5ca538?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Diamond Casino",
+      "className": "hero-image gta-hero"
+    },
+    {
+      "id": "material",
+      "section": "Material Section",
+      "context": "Luxury Supercar - Spielmaterial",
+      "description": "Bild neben der Spielmaterial-Beschreibung",
+      "usage": "Story Image in MaterialSection Component",
+      "url": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=800&auto=format&fit=crop",
+      "alt": "Luxury Supercar",
+      "className": "story-image gta-img"
+    },
+    {
+      "id": "regeln",
+      "section": "Regeln Section",
+      "context": "Casino Gaming Table - Spielzug Regeln",
+      "description": "Bild neben den Regeln zur Aufstellen der Blätter",
+      "usage": "Story Image in RegelnSection Component",
+      "url": "https://images.unsplash.com/photo-1551632786-de41ec16a83a?q=80&w=800&auto=format&fit=crop",
+      "alt": "Casino Gaming Table",
+      "className": "story-image gta-img"
+    },
+    {
+      "id": "felder",
+      "section": "Felder Section",
+      "context": "Neon City Night - Spielfeld-Farben erklärt",
+      "description": "Bild neben den Spielfeld-Farb-Erklärungen",
+      "usage": "Story Image in FelderSection Component",
+      "url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=800&auto=format&fit=crop",
+      "alt": "Neon City Night",
+      "className": "story-image gta-img"
+    },
+    {
+      "id": "immobilien",
+      "section": "Immobilien Section",
+      "context": "Luxury Penthouse - Immobilien kaufen/verkaufen",
+      "description": "Bild neben den Immobilien-Regeln",
+      "usage": "Story Image in ImmobilienSection Component",
+      "url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=800&auto=format&fit=crop",
+      "alt": "Luxury Penthouse",
+      "className": "story-image gta-img"
+    },
+    {
+      "id": "spielende",
+      "section": "Spielende Section",
+      "context": "Luxury Yacht - Spielende und Gewinner",
+      "description": "Bild neben dem Finale/Spielende-Text",
+      "usage": "Story Image in SpielendeSection Component",
+      "url": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+      "alt": "Luxury Yacht",
+      "className": "story-image gta-img"
+    }
+  ]
+}

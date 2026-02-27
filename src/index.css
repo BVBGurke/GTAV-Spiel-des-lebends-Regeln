@@ -1,0 +1,17 @@
+/* Minimal CSS Reset für das GTA V Regelwerk */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #0a0a0a;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+}

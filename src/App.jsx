@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 import logoImg from './assets/1.png';
 import { ChevronDown, Briefcase, Dices, DollarSign, MapPin, AlertCircle, Building2, Trophy } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const RuleBookWebsite = () => {
   const [activeSection, setActiveSection] = useState('start');
@@ -458,6 +459,7 @@ const RuleBookWebsite = () => {
       <ImmobilienSection />
       <SpielendeSection />
       <Footer />
+      <SpeedInsights />
     </div>
   );
 };
